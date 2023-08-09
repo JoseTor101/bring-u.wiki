@@ -1,1 +1,8 @@
 ## Meetings page
+
+### Weekly 
+
+#### Questions (Each member answer this)
+#### - What did I do ?
+#### - What problems did I have?
+#### - What am I gonna do ?
