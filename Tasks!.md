@@ -3,7 +3,7 @@
 ### 1.1 Product vision
 texto
 ### 1.2 Product vision board
-[[ProductVisionBoard.jpg]]
+[[media/ProductVisionBoard.jpg]]
 
 ### 1.3 High level design
 imagen o link
