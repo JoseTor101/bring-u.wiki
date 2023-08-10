@@ -3,6 +3,7 @@
 ### 1.1 Product vision
 texto
 ### 1.2 Product vision board
-imagen o link
+[Product vision board](https://github.com/JoseTor101/bring-u/blob/master/media/ProductVisionBoard.jpg)
+
 ### 1.3 High level design
 imagen o link
