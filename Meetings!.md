@@ -1,13 +1,13 @@
 ## Meetings page
 
-### CONTENT
+# CONTENT
 - [Weekly 1.1](###Weekly-1.1)
 
-### Weekly 
+# Weekly 
 
-### Weekly 1.1
+## Weekly 1.1
  (July 24th to July 28th)
-#### What did I do ?
+### What did I do ?
 > Jose Tordecilla
 - Hice blah blah
 > Manuela Caro
