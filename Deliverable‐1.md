@@ -5,8 +5,8 @@
 - [1. Introduction](#1-introduction)
  - [1.1 Purpose](#11-purpose)
  - [1.2 Scope](#12-scope)
- - [1.3 Product overview]()
-   - [1.3.1 Product perspective]()
+ - [1.3 Product overview](#13-product-overview)
+   - [1.3.1 Product perspective](#131-product-perspective)
    - [1.3.2 Product functions]()
    - [1.3.3 User characteristics]()
    - [1.3.4 Limitations]()
@@ -37,3 +37,17 @@ Aimed to web-page development, this application allows users to:
 - See recent orders and recommendations
 - Rate requests
 - Emergency contact someone
+
+## 1.3 Product overview
+### 1.3.1 Product perspective
+- **System Interfaces**: The system runs on the latest versions of Chrome and Brave browser on Windows,Linux and Mac
+
+- **User Interfaces**: Users will interact with the platform through an intuitive web interface, initially consisting of two main views "restaurants" and "carpooling". They will be able to search, request and take services.
+
+- **Hardware interfaces**: The system will run within the chosen cloud storage service.
+
+- **Software Interfaces**: 
+  - Integration with Maps and Geolocation API.
+  - Integration with Reviews and Ratings System
+
+- **Communication Interfaces**: The system uses HTTPS protocols for secure communication between the user's browser and the server.
