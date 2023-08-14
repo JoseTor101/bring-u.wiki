@@ -1,7 +1,7 @@
 ## Meetings page
 
-###CONTENT
-- [Weekly 1.1] (###Weekly-1.1)
+### CONTENT
+- [Weekly 1.1] (###weekly-1.1)
 
 ### Weekly 
 
@@ -10,5 +10,5 @@
 #### - What problems did I have?
 #### - What am I gonna do ?
 
-### Weekly 1.1 (July 24th to July 28th)
-### Weekly 1.1 (July 24th to July 28th)
+### Weekly 1.1
+ (July 24th to July 28th)
