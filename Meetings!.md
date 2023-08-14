@@ -1,7 +1,7 @@
 ## Meetings page
 
 ### CONTENT
-- [Weekly 1.1](###weekly-1.1)
+- [Weekly 1.1](### Weekly 1.1)
 
 ### Weekly 
 
