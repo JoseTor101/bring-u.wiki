@@ -11,7 +11,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
  (July 24th to July 28th)
 ## What did I do ?
 > Jose Tordecilla
-- Hice blah blah
+- Brainstorming and I looked up for past or similar projects.
 > Manuela Caro
 - Hice blah blah
 > Cristián Cardenas
@@ -19,7 +19,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 #### What problems did I have?
 > Jose Tordecilla
-- Hice blah blah
+- Many ideas didn't convince me, so I had a problem mading up my mind
 > Manuela Caro
 - Hice blah blah
 > Cristián Cardenas
@@ -27,17 +27,18 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 #### What am I gonna do ?
 > Jose Tordecilla
-- Hice blah blah
+- Think of what do I want the app to do, such as requirements, etc.
 > Manuela Caro
 - Hice blah blah
 > Cristián Cardenas
 - Hice blah blah
 
 # Weekly 1.2
- (July 31st to August 4th)
+ (July 31st to August 4th) First team meeting 
+
 ## What did I do ?
 > Jose Tordecilla
-- Hice blah blah
+- I did show my worries about the project and possible solutions
 > Manuela Caro
 - Hice blah blah
 > Cristián Cardenas
@@ -45,7 +46,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 #### What problems did I have?
 > Jose Tordecilla
-- Hice blah blah
+- I couldn't properly set a scope for the project's requirements
 > Manuela Caro
 - Hice blah blah
 > Cristián Cardenas
@@ -53,7 +54,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 #### What am I gonna do ?
 > Jose Tordecilla
-- Hice blah blah
+- Propose 4 requirements for the project
 > Manuela Caro
 - Hice blah blah
 > Cristián Cardenas
@@ -64,7 +65,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
  (August 7th to August 11th)
 ## What did I do ?
 > Jose Tordecilla
-- Hice blah blah
+- I started the project in Django
 > Manuela Caro
 - Hice blah blah
 > Cristián Cardenas
@@ -72,7 +73,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 #### What problems did I have?
 > Jose Tordecilla
-- Hice blah blah
+- I have to do a research on restaurant's menus in EAFIT
 > Manuela Caro
 - Hice blah blah
 > Cristián Cardenas
