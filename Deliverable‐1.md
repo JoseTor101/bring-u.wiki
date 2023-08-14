@@ -74,5 +74,6 @@ There is no particular distinction in the users that use our app, however, we an
 -**Physical/mental considerations:** The design must be intuitive for all users, which means taking into consideration several conditions and population groups.
 
 ### 1.4 Definitions
+- **MS:** Main system
 - **FS:** Food system
 - **CS:** Carpooling system
