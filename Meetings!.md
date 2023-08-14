@@ -38,7 +38,8 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 ## What did I do ?
 > Jose Tordecilla
-- I did show my worries about the project and possible solutions
+- I did show my worries about the project and possible solutions. 
+- I saw a tutorial about how to integrate ChatGPT API.
 > Manuela Caro
 - Hice blah blah
 > Cristián Cardenas
@@ -65,7 +66,8 @@ Record of team meeetings, based on: what we did, which problems we had, and what
  (August 7th to August 11th)
 ## What did I do ?
 > Jose Tordecilla
-- I started the project in Django
+- Create project issues 
+- I started the project in Django, created a couple views (Restaurant and menus)
 > Manuela Caro
 - Hice blah blah
 > Cristián Cardenas
@@ -73,7 +75,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 #### What problems did I have?
 > Jose Tordecilla
-- I have to do a research on restaurant's menus in EAFIT
+- Not enough information to fill up my views
 > Manuela Caro
 - Hice blah blah
 > Cristián Cardenas
@@ -81,7 +83,9 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 #### What am I gonna do ?
 > Jose Tordecilla
-- Hice blah blah
+- Work in project documentation
+- I have to do a research on restaurant's menus in EAFIT
+
 > Manuela Caro
 - Hice blah blah
 > Cristián Cardenas
