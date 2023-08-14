@@ -7,10 +7,10 @@
  - [1.2 Scope](#12-scope)
  - [1.3 Product overview](#13-product-overview)
    - [1.3.1 Product perspective](#131-product-perspective)
-   - [1.3.2 Product functions]()
-   - [1.3.3 User characteristics]()
-   - [1.3.4 Limitations]()
- - [1.4 Definitions]()
+   - [1.3.2 Product functions](#132-product-functions)
+   - [1.3.3 User characteristics](#133-user-characteristics)
+   - [1.3.4 Limitations](#134-limitations)
+ - [1.4 Definitions](#14-definitions)
 - [2. References]()
 - [3. Specific requirements]()
  - [3.1 External interfaces]()
@@ -51,3 +51,28 @@ Aimed to web-page development, this application allows users to:
   - Integration with Reviews and Ratings System
 
 - **Communication Interfaces**: The system uses HTTPS protocols for secure communication between the user's browser and the server.
+### 1.3.2 Product functions
+Product functions describe further in section **3.2 functions**
+
+### 1.3.3 User characteristics
+There is no particular distinction in the users that use our app, however, we anticipate that the most likely users will be college students (between the ages of seventeen and forty) because they are more familiar with these platforms and use them more frequently.
+
+### 1.3.4 Limitations
+-**Regulatory policies:** We must comply with government laws for digital services, which implies extensive research and consulting work.
+
+-**Interfaces to other applications:** A sudden change in the policies of external services or shutdown of external services.
+
+-**Parallel operation:** The server must have sufficient capacity to process the volume of requests, which may incur higher costs for storage services.
+
+-**Audit functions:** Tracking the activity and position of users can affect the efficiency and performance of the system.
+
+-**Quality requirements:** Service quality and reliability are critical to maintaining user satisfaction, which imposes constraints on response times, availability and system efficiency.
+
+-**Safety and security consideration:** Security and privacy measures must be implemented to protect user data and ensure secure transactions. This implies security expertise and good development practices.
+ -The safety of users in carpooling trips must be guaranteed without legal compromise.
+
+-**Physical/mental considerations:** The design must be intuitive for all users, which means taking into consideration several conditions and population groups.
+
+### 1.4 Definitions
+- **FS:** Food system
+- **CS:** Carpooling system
