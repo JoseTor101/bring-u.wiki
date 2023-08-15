@@ -108,55 +108,53 @@ There is no particular distinction in the users that use our app, however, we an
 
 ## 3.3 Usability requirements
 
-1. Effectiveness:
+#### 1. Effectiveness:
 
 - The app shall enable users to create and confirm a delivery request or carpool ride within 2 minutes.
 - Users shall have the ability to easily track the real-time status and progress of their active delivery or carpool request.
 - The app shall ensure that users can efficiently communicate and coordinate with other users involved in the same delivery or carpooling transaction.
 
-2. Efficiency:
+#### 2. Efficiency:
 
 - The app shall consistently load the main interface in under 3 seconds on standard campus network connections.
 - Users shall be able to initiate a new delivery or carpool request from the home screen in no more than 2 taps.
 - The app shall provide a quick and intuitive search feature for users to locate specific buildings or destinations on campus.
 
-3. Satisfaction:
+#### 3. Satisfaction:
 
 - Post-interaction surveys shall reveal that 90% of users find the app's interface visually appealing and conducive to performing tasks.
 - Users shall be able to provide feedback directly from within the app, and 80% of user-submitted feedback shall receive a response within 24 hours.
 - The app shall offer personalized recommendations for delivery or carpool options based on user preferences, aiming to enhance user satisfaction.
 
-4. Contextual Navigation:
+#### 4. Contextual Navigation:
 
 - The app shall seamlessly transition between delivery and carpooling modes, with an intuitive toggle or swipe gesture.
 - Users shall have the ability to easily switch between ongoing delivery and carpooling activities without losing their progress or context.
 
-5. Error Handling:
+#### 5. Error Handling:
 
 - The app shall provide clear, concise, and user-friendly error messages in cases of failed actions, emphasizing solutions and necessary steps to rectify the situation.
 - Users shall be able to recover from errors or interruptions in the app's functionality without losing important data or encountering undue inconvenience.
 
 ## 3.4 Performance requirements
 
-3.4 Performance Requirements:
-
-1. Concurrent User Capacity:
+#### 1. Concurrent User Capacity:
 
 - The app should support a minimum of 800 simultaneous users during peak usage hours, without compromising responsiveness or user experience.
 
-2. Response Time for Requests:
+#### 2. Response Time for Requests:
 
 - The app shall process and respond to user-initiated actions, such as creating a delivery request or joining a carpool, within 2 seconds under normal workload conditions.
 
-3. Data Throughput for Map Rendering:
+#### 3. Data Throughput for Map Rendering:
 
 - The app shall ensure that map data and route rendering for both delivery and carpooling functions are completed within 3 seconds for distances up to 10 kilometers.
 
-4. Notification Delivery Latency:
+#### 4. Notification Delivery Latency:
 
 - The app's push notifications, such as updates on accepted requests or upcoming carpool rides, shall be delivered to users' devices within 5 seconds of the corresponding event.
 
-5. Data Storage and Retrieval:
+#### 5. Data Storage and Retrieval:
 
 - The app's database shall have the capacity to store and retrieve up to 10,000 user profiles and associated delivery and carpooling data, with a maximum data retrieval time of 1 second for user-specific information.
 
