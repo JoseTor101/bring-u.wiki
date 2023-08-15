@@ -84,6 +84,28 @@ There is no particular distinction in the users that use our app, however, we an
 
 ## 3.1 External interfaces
 ## 3.2 Functions
+
+- Accept User Registration
+- Log In/Log Out
+- Create a Delivery Request
+- View Delivery Status
+- Accept/Decline Delivery Request
+- Confirm Delivery Completion
+- Browse Available Carpool Rides
+- Offer a Carpool Ride
+- Request to Join Carpool
+- Confirm Carpool Ride
+- Cancel Carpool Request/Ride
+- Rate Users (Delivery/Carpool)
+- View User History
+- Notifications for New Requests/Rides
+- Manage Account Settings
+- Contact Support
+- Provide Feedback
+- Search for Locations on Campus
+- Estimate Delivery/Carpool Time
+- Display Map with Route for Delivery/Carpool
+
 ## 3.3 Usability requirements
 ## 3.4 Performance requirements
 ## 3.5 Logical database requirements
