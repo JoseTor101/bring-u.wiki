@@ -137,6 +137,29 @@ There is no particular distinction in the users that use our app, however, we an
 - Users shall be able to recover from errors or interruptions in the app's functionality without losing important data or encountering undue inconvenience.
 
 ## 3.4 Performance requirements
+
+3.4 Performance Requirements:
+
+1. Concurrent User Capacity:
+
+- The app should support a minimum of 800 simultaneous users during peak usage hours, without compromising responsiveness or user experience.
+
+2. Response Time for Requests:
+
+- The app shall process and respond to user-initiated actions, such as creating a delivery request or joining a carpool, within 2 seconds under normal workload conditions.
+
+3. Data Throughput for Map Rendering:
+
+- The app shall ensure that map data and route rendering for both delivery and carpooling functions are completed within 3 seconds for distances up to 10 kilometers.
+
+4. Notification Delivery Latency:
+
+- The app's push notifications, such as updates on accepted requests or upcoming carpool rides, shall be delivered to users' devices within 5 seconds of the corresponding event.
+
+5. Data Storage and Retrieval:
+
+- The app's database shall have the capacity to store and retrieve up to 10,000 user profiles and associated delivery and carpooling data, with a maximum data retrieval time of 1 second for user-specific information.
+
 ## 3.5 Logical database requirements
 ## 3.6 Design constraints
 
