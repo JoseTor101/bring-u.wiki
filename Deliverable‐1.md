@@ -83,6 +83,53 @@ There is no particular distinction in the users that use our app, however, we an
 # 3. Specific requirements
 
 ## 3.1 External interfaces
+
+#### Registration/Login
+
+- a) Name: User Registration/Login
+- b) Description: User input to log in or register for the app, granting access to delivery, carpooling, and food services.
+- c) Source/Destination: User input to the app's "Log In" or "Register" function; Output to User Profile and Authentication systems.
+- d) Valid Range/Tolerance: Username and password combination for login; Valid email and password for registration.
+- e) Units of Measure: N/A
+- f) Timing: User input can be made at any time; Account verification within a few seconds.
+- g) Relationships: Linked to User Profile, Authentication, and other relevant interfaces.
+- h) Screen Formats/Organization: Split-screen with "Log In" and "Register" tabs, fields for email/username and password, and action buttons.
+- i) Window Formats/Organization: Within the app's main interface, accessible from the navigation menu.
+- j) Data Formats: Text input for email/username and password, with hidden password input.
+- k) Command Formats: User input via form submission.
+- l) End Messages: Success or error messages for login or registration completion or issues.
+***
+#### Food and Delivery Services
+
+- a) Name: Food and Delivery Services
+- b) Description: User input to browse and order food items from restaurants within the campus, with delivery options.
+- c) Source/Destination: User input to the app's "Food Services" section; Output to Menu, Order, and Delivery interfaces.
+- d) Valid Range/Tolerance: Selectable restaurants within the campus boundaries; Order quantity based on restaurant menu.
+- e) Units of Measure: N/A
+- f) Timing: User input can be made at any time; Orders processed within a few minutes.
+- g) Relationships: Linked to Restaurant Menu, Order, and Delivery interfaces.
+- h) Screen Formats/Organization: List of available restaurants; Clickable restaurant cards leading to menu display.
+- i) Window Formats/Organization: Within the app's "Food Services" section, organized by restaurant categories.
+- j) Data Formats: Text and image inputs for restaurant names and menu items.
+- k) Command Formats: User input via tapping on restaurant cards or menu items.
+- l) End Messages: Confirmation of order placement and estimated delivery time.
+
+***
+#### Carpooling Request
+
+- a) Name: Carpooling Request
+- b) Description: User input to request a carpool ride within the university campus.
+- c) Source/Destination: User input to the app's "Request Carpool" function; Output to Carpool Management and Notification interfaces.
+- d) Valid Range/Tolerance: Pickup and drop-off locations within campus boundaries; Flexible timing within next 30 minutes.
+- e) Units of Measure: Meters for distances.
+- f) Timing: User input can be made at any time; Carpool confirmation within a few seconds.
+- g) Relationships: Linked to Carpool Management, User Profile, and Notification interfaces.
+- h) Screen Formats/Organization: Form with fields for pickup and drop-off locations, departure time, and number of passengers.
+- i) Window Formats/Organization: Within the app's "Carpooling" section, accessible from the navigation menu.
+- j) Data Formats: Text input for location names, date and time picker for departure time, numeric input for passenger count.
+- k) Command Formats: User input via form submission.
+- l) End Messages: Confirmation of carpool request and details of assigned driver and passengers.
+
 ## 3.2 Functions
 
 - Accept User Registration
