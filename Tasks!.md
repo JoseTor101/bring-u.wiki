@@ -11,4 +11,4 @@ We understand the challenges that university students face, juggling demanding a
 ### 1.2 Product vision board
 ![Product vision board](https://github.com/JoseTor101/bring-u/blob/master/media/ProductVisionBoard.jpg)
 ### 1.3 High level design
-![High level design](https://github.com/JoseTor101/bring-u/blob/master/media/high-level-design.png)
+<img src="https://github.com/JoseTor101/bring-u/blob/master/media/high-level-design.png" alt="High level design" height="700">
