@@ -186,4 +186,25 @@ There is no particular distinction in the users that use our app, however, we an
 
 ## 3.6 Design constraints
 
+#### 1. Integration with University Systems:
+
+- The app shall be designed to integrate with the university's existing authentication system, ensuring a single sign-on experience for users.
+- The app's user profiles shall be linked with university identification details for verification purposes.
+
+#### 2. Scalability for Future Growth:
+
+- The app's architecture shall allow for easy scalability to accommodate a growing user base and increasing demand for delivery and carpooling services within the university campus.
+
+#### 3. Accessibility Standards:
+
+- The app's user interface shall adhere to accessibility standards (e.g., WCAG) to ensure that all users, including those with disabilities, can effectively use the app.
+
+#### 4. Real-time Data Updates:
+
+- The app's design shall enable real-time updates for delivery and carpooling statuses, ensuring users receive timely information about their requests and rides.
+
+#### 5. Limited Third-Party Integrations:
+
+- The app shall limit third-party integrations to essential services that enhance the user experience, prioritizing security and minimizing potential vulnerabilities.
+
 # 4. Video
