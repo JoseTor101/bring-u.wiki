@@ -107,6 +107,35 @@ There is no particular distinction in the users that use our app, however, we an
 - Display Map with Route for Delivery/Carpool
 
 ## 3.3 Usability requirements
+
+1. Effectiveness:
+
+- The app shall enable users to create and confirm a delivery request or carpool ride within 2 minutes.
+- Users shall have the ability to easily track the real-time status and progress of their active delivery or carpool request.
+- The app shall ensure that users can efficiently communicate and coordinate with other users involved in the same delivery or carpooling transaction.
+
+2. Efficiency:
+
+- The app shall consistently load the main interface in under 3 seconds on standard campus network connections.
+- Users shall be able to initiate a new delivery or carpool request from the home screen in no more than 2 taps.
+- The app shall provide a quick and intuitive search feature for users to locate specific buildings or destinations on campus.
+
+3. Satisfaction:
+
+- Post-interaction surveys shall reveal that 90% of users find the app's interface visually appealing and conducive to performing tasks.
+- Users shall be able to provide feedback directly from within the app, and 80% of user-submitted feedback shall receive a response within 24 hours.
+- The app shall offer personalized recommendations for delivery or carpool options based on user preferences, aiming to enhance user satisfaction.
+
+4. Contextual Navigation:
+
+- The app shall seamlessly transition between delivery and carpooling modes, with an intuitive toggle or swipe gesture.
+- Users shall have the ability to easily switch between ongoing delivery and carpooling activities without losing their progress or context.
+
+5. Error Handling:
+
+- The app shall provide clear, concise, and user-friendly error messages in cases of failed actions, emphasizing solutions and necessary steps to rectify the situation.
+- Users shall be able to recover from errors or interruptions in the app's functionality without losing important data or encountering undue inconvenience.
+
 ## 3.4 Performance requirements
 ## 3.5 Logical database requirements
 ## 3.6 Design constraints
