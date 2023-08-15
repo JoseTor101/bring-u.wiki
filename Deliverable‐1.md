@@ -138,27 +138,52 @@ There is no particular distinction in the users that use our app, however, we an
 
 ## 3.4 Performance requirements
 
-#### 1. Concurrent User Capacity:
+#### 3.4.1. Concurrent User Capacity:
 
 - The app should support a minimum of 800 simultaneous users during peak usage hours, without compromising responsiveness or user experience.
 
-#### 2. Response Time for Requests:
+#### 3.4.2. Response Time for Requests:
 
 - The app shall process and respond to user-initiated actions, such as creating a delivery request or joining a carpool, within 2 seconds under normal workload conditions.
 
-#### 3. Data Throughput for Map Rendering:
+#### 3.4.3. Data Throughput for Map Rendering:
 
 - The app shall ensure that map data and route rendering for both delivery and carpooling functions are completed within 3 seconds for distances up to 10 kilometers.
 
-#### 4. Notification Delivery Latency:
+#### 3.4.4. Notification Delivery Latency:
 
 - The app's push notifications, such as updates on accepted requests or upcoming carpool rides, shall be delivered to users' devices within 5 seconds of the corresponding event.
 
-#### 5. Data Storage and Retrieval:
+#### 3.4.5. Data Storage and Retrieval:
 
 - The app's database shall have the capacity to store and retrieve up to 10,000 user profiles and associated delivery and carpooling data, with a maximum data retrieval time of 1 second for user-specific information.
 
 ## 3.5 Logical database requirements
+
+#### 3.5.1. Types of Information and Frequency of Use:
+
+- The database shall store user profiles, including personal details, contact information, and user preferences, which are frequently accessed for authentication, transaction history, and personalized recommendations.
+
+#### 3.5.2. Accessing Capabilities:
+
+- User data shall be accessible to authenticated users, allowing them to view and manage their delivery and carpooling activities, as well as past transaction history.
+- Admin-level access shall be granted to authorized support personnel for resolving user issues and addressing system anomalies.
+
+#### 3.5.3. Data Entities and Relationships:
+
+- The database shall define entities such as "User," "Delivery Request," "Carpool Ride," and "Location."
+- Relationships shall be established between users and their respective delivery and carpooling activities, capturing associations between drivers, passengers, and delivery recipients.
+
+#### 3.5.4. Integrity Constraints:
+
+- User authentication information, such as usernames and passwords, shall be securely hashed and stored to maintain data privacy and prevent unauthorized access.
+- Delivery and carpooling requests shall have mandatory fields to ensure essential information is consistently captured.
+
+#### 3.5.5. Data Retention Requirements:
+
+- User profiles and associated transaction history shall be retained for a minimum of 12 months to support dispute resolution and historical reference.
+- Delivery and carpooling records that are older than 6 months and have been completed or canceled shall be archived to optimize database performance.
+
 ## 3.6 Design constraints
 
 # 4. Video
