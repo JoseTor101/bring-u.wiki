@@ -254,3 +254,5 @@ There is no particular distinction in the users that use our app, however, we an
 - The app shall limit third-party integrations to essential services that enhance the user experience, prioritizing security and minimizing potential vulnerabilities.
 
 # 4. Video
+Project sustenance:
+[Link](https://drive.google.com/file/d/1SUQD0kN9nhSILnPV-zjh5y-zaP7Lllyg/view)
