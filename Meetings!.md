@@ -106,26 +106,26 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Jose Tordecilla
 - I made progress in some views (HTML/CSS/JS)
 > Manuela Caro
-- Hice blah blah
+- 
 > Cristián Cardenas
-- Hice blah blah
+- 
 
 #### What problems did I have?
 > Jose Tordecilla
 - I had trouble changing database models, changes won't apply.
 > Manuela Caro
-- Hice blah blah
+-
 > Cristián Cardenas
-- Hice blah blah
+- 
 
 #### What am I gonna do ?
 > Jose Tordecilla
 - Fix model errors
 - Mockups for new coming views
 > Manuela Caro
-- Hice blah blah
+- 
 > Cristián Cardenas
-- Hice blah blah
+- 
 
 
 
@@ -161,7 +161,9 @@ Record of team meeetings, based on: what we did, which problems we had, and what
  (August 28th to September 1st)
 ## What did I do ?
 > Jose Tordecilla
-- I did create database our model with MYSQL workbench
+- I did create the database model with MYSQL workbench
+- I implemented the database models in Django
+- I implemented Login and Sign-Up functionalities
 > Manuela Caro
 - 
 > Cristián Cardenas
@@ -169,7 +171,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 #### What problems did I have?
 > Jose Tordecilla
-- Migration from MYSQL workbench model to Djando 
+-There's a base structure for sign-up forms in Django, so I couldnt implement all required fields listed in the database model. This form is under review (Even though is properly working)
 > Manuela Caro
 - 
 > Cristián Cardenas
@@ -177,8 +179,8 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 #### What am I gonna do ?
 > Jose Tordecilla
-- Program the new database models
-- Start Login/Sign-Up
+- Fix Sign-Up issues
+- Look forward implementing "place orders"
 > Manuela Caro
 - 
 > Cristián Cardenas
