@@ -171,7 +171,8 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 #### What problems did I have?
 > Jose Tordecilla
--There's a base structure for sign-up forms in Django, so I couldnt implement all required fields listed in the database model. This form is under review (Even though is properly working)
+
+- There's a base structure for sign-up forms in Django, so I couldnt implement all required fields listed in the database model. This form is under review (Even though is properly working)
 > Manuela Caro
 - 
 > Cristián Cardenas
@@ -179,6 +180,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 #### What am I gonna do ?
 > Jose Tordecilla
+
 - Fix Sign-Up issues
 - Look forward implementing "place orders"
 > Manuela Caro
