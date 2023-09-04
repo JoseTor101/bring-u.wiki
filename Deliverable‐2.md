@@ -15,6 +15,7 @@
 ## 1.2 Deployment model
 
 ## 1.3 Data model
+![Product vision board](https://github.com/JoseTor101/bring-u/blob/master/media/data-model.jpg)
 
 # 2. Mock-ups
 
