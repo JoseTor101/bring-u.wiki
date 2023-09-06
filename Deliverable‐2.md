@@ -13,9 +13,10 @@
 ## 1.1 Component model
 
 ## 1.2 Deployment model
+![Deployment diagram](https://github.com/JoseTor101/bring-u/blob/master/media/deployment-diagram.png)
 
 ## 1.3 Data model
-![Product vision board](https://github.com/JoseTor101/bring-u/blob/master/media/data-model.jpg)
+![Data diagram](https://github.com/JoseTor101/bring-u/blob/master/media/data-model.jpg)
 
 # 2. Mock-ups
 
