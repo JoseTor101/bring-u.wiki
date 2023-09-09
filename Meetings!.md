@@ -22,7 +22,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- Brainstorming in an attemp to create something original
 
 #### What problems did I have?
 > Jose Tordecilla
@@ -30,7 +30,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- A lot of things were already made
 
 #### What am I gonna do ?
 > Jose Tordecilla
@@ -38,7 +38,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- THink out of the box
 
 # Weekly 1.2
  (July 31st to August 4th) First team meeting 
@@ -50,7 +50,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- Learned about multiple AI Tools for python
 
 #### What problems did I have?
 > Jose Tordecilla
@@ -58,7 +58,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- A lot of AI Tools required training and that's not viable for this project scale
 
 #### What am I gonna do ?
 > Jose Tordecilla
@@ -66,7 +66,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- Use already trained tools for the project
 
 
 # Weekly 1.3
@@ -78,7 +78,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- Prepared my programming enviroment and research about the tools we were going to use
 
 #### What problems did I have?
 > Jose Tordecilla
@@ -86,7 +86,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- Django can be problematic sometimes
 
 #### What am I gonna do ?
 > Jose Tordecilla
@@ -96,7 +96,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- Learn as much as I can about Django
 
 
 
@@ -108,7 +108,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- I set up the github connection to the project repository
 
 #### What problems did I have?
 > Jose Tordecilla
@@ -116,7 +116,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 -
 > Cristián Cardenas
-- 
+- I didn't had any problems
 
 #### What am I gonna do ?
 > Jose Tordecilla
@@ -125,7 +125,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- Focus in the AI programming
 
 
 
@@ -138,7 +138,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- Started first AI testings
 
 #### What problems did I have?
 > Jose Tordecilla
@@ -146,7 +146,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- I had trouble with the packages because those could only work locally in my computer and not in any other
 
 #### What am I gonna do ?
 > Jose Tordecilla
@@ -155,7 +155,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- Research new models or make the one I have portable somehow
 
 # Weekly 2.2
  (August 28th to September 1st)
@@ -167,7 +167,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- I've got decent results from the AI using basic text
 
 #### What problems did I have?
 > Jose Tordecilla
@@ -176,7 +176,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- Using paint and making only one line can make the AI print a completly different result
 
 #### What am I gonna do ?
 > Jose Tordecilla
@@ -186,7 +186,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- Research better settings for the AI model
 
 # Weekly 2.3
  (September 4th to September 8th)
@@ -196,7 +196,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- Implemented new settings to the AI making it better at reading signs and menus
 
 #### What problems did I have?
 > Jose Tordecilla
@@ -204,7 +204,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- Some photos and it's quality changed the result completely
 
 #### What am I gonna do ?
 > Jose Tordecilla
@@ -212,7 +212,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- Researched for more training data (Also look up for data in spanish)
 # Weekly 2.4
  (September 11th to September 15th)
 
@@ -222,7 +222,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- I've got pretty good results with the AI model and I could see the output in an image file and not via console
 
 #### What problems did I have?
 > Jose Tordecilla
@@ -230,7 +230,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- Triying to create an image containing the results of the image to text
 
 #### What am I gonna do ?
 > Jose Tordecilla
@@ -238,5 +238,5 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - 
 > Cristián Cardenas
-- 
+- Use more of the tools Tesseract provides to improve the AI model
 
