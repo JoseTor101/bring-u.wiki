@@ -75,7 +75,6 @@ There is no particular distinction in the users that use our app, however, we an
 
 ### 1.4 Definitions
 - **MS:** Main system
-- **FS:** Food system
 - **CS:** Carpooling system
 
 # 2. References 
@@ -135,27 +134,30 @@ There is no particular distinction in the users that use our app, however, we an
 - l) End Messages: Confirmation of carpool request and details of assigned driver and passengers.
 
 ## 3.2 Functions
-
-- Accept User Registration
-- Log In/Log Out
-- Create a Delivery Request
-- View Delivery Status
-- Accept/Decline Delivery Request
-- Confirm Delivery Completion
-- Browse Available Carpool Rides
-- Offer a Carpool Ride
-- Request to Join Carpool
-- Confirm Carpool Ride
-- Cancel Carpool Request/Ride
-- Rate Users (Delivery/Carpool)
-- View User History
-- Notifications for New Requests/Rides
-- Manage Account Settings
-- Contact Support
-- Provide Feedback
-- Search for Locations on Campus
-- Estimate Delivery/Carpool Time
-- Display Map with Route for Delivery/Carpool
+**FMS0:** If the form fields are properly filled, then, the main system shall allow the user with the ability to sign-up.  
+**FMS1:** If the user exists in database and the in info is correct then, the main system shall provide the user with the ability to login / signup  
+**FMS2:** If the user clicks a product, the order system shall provide the user with the ability to place a delivery request  
+**FMS3:** After placing a delivery request, the main system shall be able to show from the database all the active user orders.  
+**FMS4:** If there’s a current order, the main system should be able to show from database the delivery status of the order if and only if the order is uncompleted. If the delivery man successfully finishes the order, mark it as completed.  
+**FMS5:** If a user is logged as delivery man, then, the main system shall be able to show from database all available orders to deliver if and only if they aren’t taken.  
+**FMS6:** If a user is logged as delivery man, then, the main system shall provide the user with the ability to take delivery orders. An order can be taken if and only if the delivery man doesn’t have another taken orders at the moment and another one didn’t take it yet.  
+**FMS7:** If a user is logged as delivery man, then, the main system shall provide the user with the ability to cancel delivery orders. The order shall be removed from the associated orders to this delivery man in database.  
+**FMS8:** If a user is logged as delivery man and has taken an order request, the main system shall the provide the user with the ability to confirm delivery of the order. This confirmation is accepted if and if the user that requested the services verifies its order arrival too.  
+**FMS9:** The main system should provide the user with the ability to rate its delivery man. If and only if and the order has been delivered.   
+**FMS10:** The main system should provide the user with the ability to see all the orders in its history. If and only if the order has been completed or cancelled.  
+**FMS11:** The main system should be able to show notifications, related with order status, offers and useful information.   
+**FMS12:** The main system should provide the user with the ability to manage account settings, such as updating info and deleting its profile.   
+**FMS13:** The main system could provide the user with the ability to contact support.  
+**FMS14:** The main system could provide the user with the ability to send feedback.  
+**FMS15:** The main system shall provide the user with the ability to search a desired business within the campus. The business will be show if and only if exists in database, if exits if must allow the user to click on it and see more details.  
+**FCS0:** In case the carpooling system is included, the main system shall provide the user with the ability to register as carpooler provider.  
+**FCS1:** In case the carpooling system is included, the carpooling system shall provide the user with the ability to browse all the available carpool rides. If and only if the carpoolers are available.  
+**FCS2:** In case the carpooling system is included, the carpooling system shall provide the carpooler with the ability to offer a carpooler ride. If and only if there isn’t another active carpooler ride.   
+**FCS3:** In case the carpooling system is included, the carpooling system shall provide the user with the ability to join a carpooling ride. If and only if there isn’t another active carpooling ride.  
+**FCS4:** In case the carpooling system is included, the carpooling system shall provide the user with the ability to confirm a carpooling ride. If and only if the carpooler accepted the request previously.  
+**FCS5:** In case the carpooling system is included, the carpooling system shall provide the user with the ability to cancel its carpooling request. If and only the order hasn’t been confirmed.  
+**FCS6:** In case the carpooling system is included, the carpooling system could be able to calculate from request the approximated time of when it’s carpooler will arrive.  
+**FCS7:** In case the carpooling system is included, the carpooling system could be able to show from a map all the available carpoolers and their routes.  
 
 ## 3.3 Usability requirements
 
