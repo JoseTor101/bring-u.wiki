@@ -112,6 +112,8 @@ Google maps API is intented to provide a visual representation of the area troug
 
 **FMS16:** If the user is logged as a staff user, the main system shall me provide the user with the ability to upload a photo of today restaurant's menu , that later on will be processed by the image to text AI model. If the info is correct, the menu of the restaurant is updated. 
 
+**FMS17:** If the user had place and order and this one has been taken by a delivery man, then, the main system shall provide de user with the ability to chat with the delivery man and viceversa. The chat will be open if and only if the order hasn't finished.
+
 **FCS0:** In case the carpooling system is included, the main system shall provide the user with the ability to register as carpooler provider.  
 
 **FCS1:** In case the carpooling system is included, the carpooling system shall provide the user with the ability to browse all the available carpool rides. If and only if the carpoolers are available.  
