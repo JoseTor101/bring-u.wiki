@@ -52,7 +52,7 @@ Aimed to web-page development, this application allows users to:
 
 - **Communication Interfaces**: The system uses HTTPS protocols for secure communication between the user's browser and the server.
 ### 1.3.2 Product functions
-Product functions describe further in section **3.2 functions**
+In general, bring-u allows the user to create a profile that gives him access to: see available products, place orders, take delivery requests if wanted and talk with the assigned delivery man trough an internal chat system.
 
 ### 1.3.3 User characteristics
 There is no particular distinction in the users that use our app, however, we anticipate that the most likely users will be college students (between the ages of seventeen and forty) because they are more familiar with these platforms and use them more frequently.
