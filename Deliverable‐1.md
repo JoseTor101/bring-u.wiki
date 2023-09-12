@@ -82,7 +82,7 @@ Google maps API is intented to provide a visual representation of the area troug
 
 **FMS1:** If the user exists in database and the in info is correct then, the main system shall provide the user with the ability to login 
 
-**FMS2:** The main system shall provide the user with the ability to browse between all available restaurants
+**FMS2:** The main system shall provide the user with the ability to browse between all available restaurants and products
 
 **FMS3:** The main system shall provide the user with the ability to search a desired business within the campus. The business will be show if and only if exists in database, if exits if must allow the user to click on it and see more details.  
 
