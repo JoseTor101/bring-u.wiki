@@ -3,17 +3,19 @@
 # Content
 
 - [1. Architecture models](#1-architecture-models)
- - [1.1 Component model](#11-component-model)
- - [1.2 Deployment model](#12-deployment-model)
+ - [1.1 Deployment model](#11-deployment-model)
+ - [1.2 Component model](#12-component-model)
  - [1.3 Data model](#13-data-model)
 - [2. Mock-ups](#2-mock-ups)
 - [3. Specific requirements](#3-video)
 
 # 1. Architecture models
-## 1.1 Component model
 
-## 1.2 Deployment model
+## 1.1 Deployment model
 ![Deployment diagram](https://github.com/JoseTor101/bring-u/blob/master/media/deployment-diagram.png)
+
+## 1.2 Component model
+
 
 ## 1.3 Data model
 ![Data diagram](https://github.com/JoseTor101/bring-u/blob/master/media/data-model.jpg)
