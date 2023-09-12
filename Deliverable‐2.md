@@ -7,7 +7,7 @@
  - [1.2 Component model](#12-component-model)
  - [1.3 Data model](#13-data-model)
 - [2. Mock-ups](#2-mock-ups)
-- [3. Specific requirements](#3-video)
+- [3. Video](#3-video)
 
 # 1. Architecture models
 
