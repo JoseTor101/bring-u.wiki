@@ -82,35 +82,37 @@ Google maps API is intented to provide a visual representation of the area troug
 
 **FMS1:** If the user exists in database and the in info is correct then, the main system shall provide the user with the ability to login 
 
-**FMS2:** If the user clicks a product, the order system shall provide the user with the ability to place a delivery request  
+**FMS2:** The main system shall provide the user with the ability to browse between all available restaurants
 
-**FMS3:** After placing a delivery request, the main system shall be able to show from the database all the active user orders.  
+**FMS3:** The main system shall provide the user with the ability to search a desired business within the campus. The business will be show if and only if exists in database, if exits if must allow the user to click on it and see more details.  
 
-**FMS4:** If there’s a current order, the main system should be able to show from database the delivery status of the order if and only if the order is uncompleted. If the delivery man successfully finishes the order, mark it as completed.  
+**FMS4:** If the user clicks a product, the main system shall provide the user with the ability to place a delivery request  
 
-**FMS5:** If a user is logged as delivery man, then, the main system shall be able to show from database all available orders to deliver if and only if they aren’t taken.  
+**FMS5:** After placing a delivery request, the main system shall be able to show from the database all the active user orders.  
 
-**FMS6:** If a user is logged as delivery man, then, the main system shall provide the user with the ability to take delivery orders. An order can be taken if and only if the delivery man doesn’t have another taken orders at the moment and another one didn’t take it yet.  
+**FMS6:** If there’s a current order, the main system should be able to show from database the delivery status of the order if and only if the order is uncompleted. If the delivery man successfully finishes the order, mark it as completed.  
 
-**FMS7:** If a user is logged as delivery man, then, the main system shall provide the user with the ability to cancel delivery orders. The order shall be removed from the associated orders to this delivery man in database.  
+**FMS7:** If a user is logged as delivery man, then, the main system shall be able to show from database all available orders to deliver if and only if they aren’t taken.  
 
-**FMS8:** If a user is logged as delivery man and has taken an order request, the main system shall the provide the user with the ability to confirm delivery of the order. This confirmation is accepted if and if the user that requested the services verifies its order arrival too.  
+**FMS8:** If a user is logged as delivery man, then, the main system shall provide the user with the ability to take delivery orders. An order can be taken if and only if the delivery man doesn’t have another taken orders at the moment and another one didn’t take it yet.  
 
-**FMS9:** The main system should provide the user with the ability to rate its delivery man. If and only if and the order has been delivered.   
+**FMS9:** If a user is logged as delivery man, then, the main system shall provide the user with the ability to cancel delivery orders. The order shall be removed from the associated orders to this delivery man in database.  
 
-**FMS10:** The main system should provide the user with the ability to see all the orders in its history. If and only if the order has been completed or cancelled.  
+**FMS10:** If a user is logged as delivery man and has taken an order request, the main system shall the provide the user with the ability to confirm delivery of the order. This confirmation is accepted if and if the user that requested the services verifies its order arrival too.  
 
-**FMS11:** The main system should be able to show notifications, related with order status, offers and useful information.   
+**FMS11:** The main system should provide the user with the ability to rate its delivery man. If and only if and the order has been delivered.   
 
-**FMS12:** The main system should provide the user with the ability to manage account settings, such as updating info and deleting its profile.   
+**FMS12:** The main system should provide the user with the ability to see all the orders in its history. If and only if the order has been completed or cancelled.  
 
-**FMS13:** The main system could provide the user with the ability to contact support.  
+**FMS13:** The main system should be able to show notifications, related with order status, offers and useful information.   
 
-**FMS14:** The main system could provide the user with the ability to send feedback.  
+**FMS14:** The main system should provide the user with the ability to manage account settings, such as updating info and deleting its profile.   
 
-**FMS15:** The main system shall provide the user with the ability to search a desired business within the campus. The business will be show if and only if exists in database, if exits if must allow the user to click on it and see more details.  
+**FMS15:** The main system could provide the user with the ability to contact support.  
 
-**FMS16:** If the user is logged as a staff user, the main system shall me provide the user with the ability to upload a photo of today restaurant's menu , that later on will be processed by the image to text AI model. If the info is correct, the menu of the restaurant is updated. 
+**FMS16:** The main system could provide the user with the ability to send feedback.  
+
+**FMS17:** If the user is logged as a staff user, the main system shall me provide the user with the ability to upload a photo of today restaurant's menu , that later on will be processed by the image to text AI model. If the info is correct, the menu of the restaurant is updated. 
 
 **FCS0:** In case the carpooling system is included, the main system shall provide the user with the ability to register as carpooler provider.  
 
