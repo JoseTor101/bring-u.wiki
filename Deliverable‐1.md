@@ -171,6 +171,8 @@ Google maps API is intented to provide a visual representation of the area troug
 **PR04:** The app's database shall have the capacity to store and retrieve up to 10,000 user profiles and associated delivery and carpooling data, with a maximum data retrieval time of 1 second for user-specific information.  
 
 ## 3.5 Logical database requirements
+**LDR1: **
+The system must be buil based on the following entities:
 
 #### 1. Types of Information and Frequency of Use:
 
@@ -198,21 +200,13 @@ Google maps API is intented to provide a visual representation of the area troug
 
 ## 3.6 Design constraints
 
-#### 1. Scalability for Future Growth:
+**DC00:** The app's architecture shall allow for easy scalability to accommodate a growing user base and increasing demand for delivery and carpooling services within the university campus.
 
-- The app's architecture shall allow for easy scalability to accommodate a growing user base and increasing demand for delivery and carpooling services within the university campus.
+**DC01:** The app's user interface shall adhere to accessibility standards (e.g., WCAG) to ensure that all users, including those with disabilities, can effectively use the app.
 
-#### 2. Accessibility Standards:
+**DC02:** The app's design shall enable real-time updates for delivery and carpooling statuses, ensuring users receive timely information about their requests and rides.
 
-- The app's user interface shall adhere to accessibility standards (e.g., WCAG) to ensure that all users, including those with disabilities, can effectively use the app.
-
-#### 3. Real-time Data Updates:
-
-- The app's design shall enable real-time updates for delivery and carpooling statuses, ensuring users receive timely information about their requests and rides.
-
-#### 4. Limited Third-Party Integrations:
-
-- The app shall limit third-party integrations to essential services that enhance the user experience, prioritizing security and minimizing potential vulnerabilities.
+**DC03:** The app shall limit third-party integrations to essential services that enhance the user experience, prioritizing security and minimizing potential vulnerabilities.
 
 # 4. Video
 [LINK](https://drive.google.com/file/d/1SUQD0kN9nhSILnPV-zjh5y-zaP7Lllyg/view)
