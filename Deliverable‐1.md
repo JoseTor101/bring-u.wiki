@@ -27,30 +27,14 @@
 Our purpose is to enhance the student experience on campus by providing an easy-to-use platform for food deliveries from local restaurants and carpooling services. This initiative aims to optimize mobility, reduce waiting times for orders and allow students to generate revenue. With "Bring-U", we envision a university environment in which students meet their on-campus needs in a faster and more accessible way.
 
 ## 1.2 Scope
-This document specifies requirements for a simple application for food and carpooling requests.
-Aimed to web-page development, this application allows users to:
-
-- See local restaurants and its Menus 
-- Manage food orders (Place, take, cancel)
-- Manage carpooling requests (Place, take, cancel) 
-- Chat with its service provider 
-- See recent orders and recommendations
-- Rate requests
-- Emergency contact someone
+Aimed to web-page development, Bring-u is intended to be use by any user within campus. Creating an account, this application will allow users to:
+See local businesses in the campus and its products, place orders and stablish contact with it's service provider, also if wanted take deliveries and complete them. Not only does it make university life easier by reducing tedious queues and waiting time, but it also provides additional income to students while they pursue their academic activities.
 
 ## 1.3 Product overview
 ### 1.3.1 Product perspective
-- **System Interfaces**: The system runs on the latest versions of Chrome and Brave browser on Windows,Linux and Mac
 
-- **User Interfaces**: Users will interact with the platform through an intuitive web interface, initially consisting of two main views "restaurants" and "carpooling". They will be able to search, request and take services.
+This is an independant project that isn't intended to be part of a greater system, that's why all integrations are locally implemented. This webpage will run in the commercial known browsers, such as Chrome or Brave and deployed in the choosen cloud server. In case of incluiding the carpooling system, we'll look forward integrating Google Maps API.
 
-- **Hardware interfaces**: The system will run within the chosen cloud storage service.
-
-- **Software Interfaces**: 
-  - Integration with Maps and Geolocation API.
-  - Integration with Reviews and Ratings System
-
-- **Communication Interfaces**: The system uses HTTPS protocols for secure communication between the user's browser and the server.
 ### 1.3.2 Product functions
 In general, bring-u allows the user to create a profile that gives him access to: see available products, place orders, take delivery requests if wanted and talk with the assigned delivery man trough an internal chat system.
 
@@ -58,20 +42,20 @@ In general, bring-u allows the user to create a profile that gives him access to
 There is no particular distinction in the users that use our app, however, we anticipate that the most likely users will be college students (between the ages of seventeen and forty) because they are more familiar with these platforms and use them more frequently.
 
 ### 1.3.4 Limitations
--**Regulatory policies:** We must comply with government laws for digital services, which implies extensive research and consulting work.
+**Regulatory policies:** We must comply with government laws for digital services, which implies extensive research and consulting work.
 
--**Interfaces to other applications:** A sudden change in the policies of external services or shutdown of external services.
+**Interfaces to other applications:** A sudden change in the policies of external services or shutdown of external services.
 
--**Parallel operation:** The server must have sufficient capacity to process the volume of requests, which may incur higher costs for storage services.
+**Parallel operation:** The server must have sufficient capacity to process the volume of requests, which may incur higher costs for storage services.
 
--**Audit functions:** Tracking the activity and position of users can affect the efficiency and performance of the system.
+**Audit functions:** Tracking the activity and position of users can affect the efficiency and performance of the system.
 
--**Quality requirements:** Service quality and reliability are critical to maintaining user satisfaction, which imposes constraints on response times, availability and system efficiency.
+**Quality requirements:** Service quality and reliability are critical to maintaining user satisfaction, which imposes constraints on response times, availability and system efficiency.
 
--**Safety and security consideration:** Security and privacy measures must be implemented to protect user data and ensure secure transactions. This implies security expertise and good development practices.
+**Safety and security consideration:** Security and privacy measures must be implemented to protect user data and ensure secure transactions. This implies security expertise and good development practices.
  -The safety of users in carpooling trips must be guaranteed without legal compromise.
 
--**Physical/mental considerations:** The design must be intuitive for all users, which means taking into consideration several conditions and population groups.
+**Physical/mental considerations:** The design must be intuitive for all users, which means taking into consideration several conditions and population groups.
 
 ### 1.4 Definitions
 - **MS:** Main system
@@ -135,81 +119,96 @@ There is no particular distinction in the users that use our app, however, we an
 
 ## 3.2 Functions
 **FMS0:** If the form fields are properly filled, then, the main system shall allow the user with the ability to sign-up.  
+
 **FMS1:** If the user exists in database and the in info is correct then, the main system shall provide the user with the ability to login / signup  
+
 **FMS2:** If the user clicks a product, the order system shall provide the user with the ability to place a delivery request  
+
 **FMS3:** After placing a delivery request, the main system shall be able to show from the database all the active user orders.  
+
 **FMS4:** If there’s a current order, the main system should be able to show from database the delivery status of the order if and only if the order is uncompleted. If the delivery man successfully finishes the order, mark it as completed.  
+
 **FMS5:** If a user is logged as delivery man, then, the main system shall be able to show from database all available orders to deliver if and only if they aren’t taken.  
+
 **FMS6:** If a user is logged as delivery man, then, the main system shall provide the user with the ability to take delivery orders. An order can be taken if and only if the delivery man doesn’t have another taken orders at the moment and another one didn’t take it yet.  
+
 **FMS7:** If a user is logged as delivery man, then, the main system shall provide the user with the ability to cancel delivery orders. The order shall be removed from the associated orders to this delivery man in database.  
+
 **FMS8:** If a user is logged as delivery man and has taken an order request, the main system shall the provide the user with the ability to confirm delivery of the order. This confirmation is accepted if and if the user that requested the services verifies its order arrival too.  
+
 **FMS9:** The main system should provide the user with the ability to rate its delivery man. If and only if and the order has been delivered.   
+
 **FMS10:** The main system should provide the user with the ability to see all the orders in its history. If and only if the order has been completed or cancelled.  
+
 **FMS11:** The main system should be able to show notifications, related with order status, offers and useful information.   
+
 **FMS12:** The main system should provide the user with the ability to manage account settings, such as updating info and deleting its profile.   
+
 **FMS13:** The main system could provide the user with the ability to contact support.  
+
 **FMS14:** The main system could provide the user with the ability to send feedback.  
+
 **FMS15:** The main system shall provide the user with the ability to search a desired business within the campus. The business will be show if and only if exists in database, if exits if must allow the user to click on it and see more details.  
+
+**FMS16:** If the user is logged as a staff user, the main system shall me provide the user with the ability to upload a photo of today restaurant's menu , that later on will be processed by the image to text AI model. If the info is correct, the menu of the restaurant is updated. 
+
 **FCS0:** In case the carpooling system is included, the main system shall provide the user with the ability to register as carpooler provider.  
+
 **FCS1:** In case the carpooling system is included, the carpooling system shall provide the user with the ability to browse all the available carpool rides. If and only if the carpoolers are available.  
+
 **FCS2:** In case the carpooling system is included, the carpooling system shall provide the carpooler with the ability to offer a carpooler ride. If and only if there isn’t another active carpooler ride.   
+
 **FCS3:** In case the carpooling system is included, the carpooling system shall provide the user with the ability to join a carpooling ride. If and only if there isn’t another active carpooling ride.  
+
 **FCS4:** In case the carpooling system is included, the carpooling system shall provide the user with the ability to confirm a carpooling ride. If and only if the carpooler accepted the request previously.  
+
 **FCS5:** In case the carpooling system is included, the carpooling system shall provide the user with the ability to cancel its carpooling request. If and only the order hasn’t been confirmed.  
+
 **FCS6:** In case the carpooling system is included, the carpooling system could be able to calculate from request the approximated time of when it’s carpooler will arrive.  
+
 **FCS7:** In case the carpooling system is included, the carpooling system could be able to show from a map all the available carpoolers and their routes.  
 
 ## 3.3 Usability requirements
 
 #### 1. Effectiveness:
 
-- The app shall enable users to create and confirm a delivery request or carpool ride within 2 minutes.
-- Users shall have the ability to easily track the real-time status and progress of their active delivery or carpool request.
-- The app shall ensure that users can efficiently communicate and coordinate with other users involved in the same delivery or carpooling transaction.
+**UR0:** The app shall enable users to create and confirm a delivery request or carpool(if included) ride within 2 minutes.  
+**UR1:** Users should have the ability to easily track the real-time status and progress of their active delivery or carpool request.  
+**UR2:** The app shall ensure that users can efficiently communicate and coordinate with other users involved in the same delivery or carpooling transaction.  
 
 #### 2. Efficiency:
 
-- The app shall consistently load the main interface in under 3 seconds on standard campus network connections.
-- Users shall be able to initiate a new delivery or carpool request from the home screen in no more than 2 taps.
-- The app shall provide a quick and intuitive search feature for users to locate specific buildings or destinations on campus.
+**UR3:** The app shall consistently load the main interface in under 3 seconds on standard campus network connections.  
+**UR4:** Users shall be able to initiate a new delivery or carpool request from the home screen in no more than 3 taps.  
+**UR5:** The app shall provide a quick and intuitive search feature for users to locate specific buildings or destinations on campus.  
 
 #### 3. Satisfaction:
 
-- Post-interaction surveys shall reveal that 90% of users find the app's interface visually appealing and conducive to performing tasks.
-- Users shall be able to provide feedback directly from within the app, and 80% of user-submitted feedback shall receive a response within 24 hours.
-- The app shall offer personalized recommendations for delivery or carpool options based on user preferences, aiming to enhance user satisfaction.
+**UR6:**  Post-interaction surveys shall reveal that 90% of users find the app's interface visually appealing and conducive to performing tasks.  
+**UR7:** Users shall be able to provide feedback directly from within the app, and 80% of user-submitted feedback shall receive a response within 24 hours.  
+**UR8:** The app shall offer personalized recommendations for delivery or carpool options based on user preferences, aiming to enhance user satisfaction.  
 
 #### 4. Contextual Navigation:
 
-- The app shall seamlessly transition between delivery and carpooling modes, with an intuitive toggle or swipe gesture.
-- Users shall have the ability to easily switch between ongoing delivery and carpooling activities without losing their progress or context.
+**UR9:** In case the carpooling system is included, the app shall seamlessly transition between delivery and carpooling modes, with an intuitive toggle or swipe gesture.  
+**UR10:** In case the carpooling system is included, Users shall have the ability to easily switch between ongoing delivery and carpooling activities without losing their progress or context.  
 
 #### 5. Error Handling:
 
-- The app shall provide clear, concise, and user-friendly error messages in cases of failed actions, emphasizing solutions and necessary steps to rectify the situation.
-- Users shall be able to recover from errors or interruptions in the app's functionality without losing important data or encountering undue inconvenience.
+**UR11:** The app shall provide clear, concise, and user-friendly error messages in cases of failed actions, emphasizing solutions and necessary steps to rectify the situation.  
+**UR12:** Users shall be able to recover from errors or interruptions in the app's functionality without losing important data or encountering undue inconvenience.  
 
 ## 3.4 Performance requirements
 
-#### 1. Concurrent User Capacity:
+**PR00:** The app should support a minimum of 800 simultaneous users during peak usage hours, without compromising responsiveness or user experience.  
 
-- The app should support a minimum of 800 simultaneous users during peak usage hours, without compromising responsiveness or user experience.
+**PR01:** The app shall process and respond to user-initiated actions, such as creating a delivery request or joining a carpool, within 2 seconds under normal workload conditions.  
 
-#### 2. Response Time for Requests:
+**PR02:** The app shall ensure that map data and route rendering for both delivery and carpooling functions are completed within 3 seconds for distances up to 10 kilometers.  
 
-- The app shall process and respond to user-initiated actions, such as creating a delivery request or joining a carpool, within 2 seconds under normal workload conditions.
+**PR03:** The app's push notifications, such as updates on accepted requests or upcoming carpool rides, shall be delivered to users' devices within 5 seconds of the corresponding event.  
 
-#### 3. Data Throughput for Map Rendering:
-
-- The app shall ensure that map data and route rendering for both delivery and carpooling functions are completed within 3 seconds for distances up to 10 kilometers.
-
-#### 4. Notification Delivery Latency:
-
-- The app's push notifications, such as updates on accepted requests or upcoming carpool rides, shall be delivered to users' devices within 5 seconds of the corresponding event.
-
-#### 5. Data Storage and Retrieval:
-
-- The app's database shall have the capacity to store and retrieve up to 10,000 user profiles and associated delivery and carpooling data, with a maximum data retrieval time of 1 second for user-specific information.
+**PR04:** The app's database shall have the capacity to store and retrieve up to 10,000 user profiles and associated delivery and carpooling data, with a maximum data retrieval time of 1 second for user-specific information.  
 
 ## 3.5 Logical database requirements
 
