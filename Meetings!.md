@@ -192,7 +192,8 @@ Record of team meeetings, based on: what we did, which problems we had, and what
  (September 4th to September 8th)
 ## What did I do ?
 > Jose Tordecilla
--
+- I did implement placing orders functionality for restaurant in campus
+- I did create a profile view
 > Manuela Caro
 - 
 > Cristián Cardenas
@@ -200,7 +201,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 #### What problems did I have?
 > Jose Tordecilla
-- 
+- Problems saving the information through the Django default form.
 > Manuela Caro
 - 
 > Cristián Cardenas
@@ -208,7 +209,8 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 #### What am I gonna do ?
 > Jose Tordecilla
-- 
+- Work on personalized request
+- Show orders in profile
 > Manuela Caro
 - 
 > Cristián Cardenas
@@ -218,7 +220,8 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 ## What did I do ?
 > Jose Tordecilla
--
+- I did finish the place order requirement.
+- I extended profile functionalities: Now you can see active orders and cancel them. 
 > Manuela Caro
 - 
 > Cristián Cardenas
@@ -226,7 +229,9 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 #### What problems did I have?
 > Jose Tordecilla
-- 
+- I had to redo the User model because of the default User model for Django
+- Trouble parsing info and creating request in database. 
+
 > Manuela Caro
 - 
 > Cristián Cardenas
@@ -234,7 +239,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 #### What am I gonna do ?
 > Jose Tordecilla
-- 
+- Start my next sprint requirement, related to deliveries.
 > Manuela Caro
 - 
 > Cristián Cardenas
