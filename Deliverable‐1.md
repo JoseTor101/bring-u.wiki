@@ -80,7 +80,7 @@ Google maps API is intented to provide a visual representation of the area troug
 ## 3.2 Functions
 **FMS0:** If the form fields are properly filled, then, the main system shall allow the user with the ability to sign-up.  
 
-**FMS1:** If the user exists in database and the in info is correct then, the main system shall provide the user with the ability to login / signup  
+**FMS1:** If the user exists in database and the in info is correct then, the main system shall provide the user with the ability to login 
 
 **FMS2:** If the user clicks a product, the order system shall provide the user with the ability to place a delivery request  
 
