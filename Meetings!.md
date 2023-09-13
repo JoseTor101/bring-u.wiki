@@ -76,7 +76,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - Create project issues 
 - I started the project in Django, created a couple views (Restaurant and menus)
 > Manuela Caro
-- 
+- Applied my Django knowledge to the development of the page.
 > Cristián Cardenas
 - Prepared my programming enviroment and research about the tools we were going to use
 
@@ -84,7 +84,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Jose Tordecilla
 - Not enough information to fill up my views
 > Manuela Caro
-- 
+- When i made changes to the pages, it stopped working. 
 > Cristián Cardenas
 - Django can be problematic sometimes
 
@@ -92,9 +92,8 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Jose Tordecilla
 - Work in project documentation
 - I have to do a research on restaurant's menus in EAFIT
-
 > Manuela Caro
-- 
+- Learn more about Django.
 > Cristián Cardenas
 - Learn as much as I can about Django
 
@@ -106,7 +105,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Jose Tordecilla
 - I made progress in some views (HTML/CSS/JS)
 > Manuela Caro
-- 
+- I looked up similar pages to get inspiration.
 > Cristián Cardenas
 - I set up the github connection to the project repository
 
@@ -114,7 +113,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Jose Tordecilla
 - I had trouble changing database models, changes won't apply.
 > Manuela Caro
--
+- None.
 > Cristián Cardenas
 - I didn't had any problems
 
@@ -123,7 +122,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - Fix model errors
 - Mockups for new coming views
 > Manuela Caro
-- 
+- I don't know how implement a feature yet. So i will investigate how to implement it.
 > Cristián Cardenas
 - Focus in the AI programming
 
@@ -134,9 +133,8 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 ## What did I do ?
 > Jose Tordecilla
 - Created mockups for 4 views (2 added)
-
 > Manuela Caro
-- 
+- I created mockups ideas.
 > Cristián Cardenas
 - Started first AI testings
 
@@ -144,7 +142,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Jose Tordecilla
 - I had a trouble trying to stablish connection between views and databases entities.
 > Manuela Caro
-- 
+- None.
 > Cristián Cardenas
 - I had trouble with the packages because those could only work locally in my computer and not in any other
 
@@ -153,7 +151,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - Look forward programming the views
 - Sketch a database
 > Manuela Caro
-- 
+- Finish the mockups
 > Cristián Cardenas
 - Research new models or make the one I have portable somehow
 
