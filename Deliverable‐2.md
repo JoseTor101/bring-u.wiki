@@ -22,5 +22,24 @@
 ![Data diagram](https://github.com/JoseTor101/bring-u/blob/master/media/documentation/data-model.png)
 
 # 2. Mock-ups
+## Navigation map
+![Navegation map](https://github.com/JoseTor101/bring-u/blob/master/media/documentation/photo_2023-09-13_07-45-56.jpg)
+
+## Views
+![View 1](https://github.com/JoseTor101/bring-u/blob/master/media/documentation/photo_2023-09-13_07-45-27.jpg)
+
+![View 2](https://github.com/JoseTor101/bring-u/blob/master/media/documentation/photo_2023-09-13_07-45-45.jpg)
+
+![View 3](https://github.com/JoseTor101/bring-u/blob/master/media/documentation/photo_2023-09-13_07-44-58.jpg)
+
+![View 4](https://github.com/JoseTor101/bring-u/blob/master/media/documentation/photo_2023-09-13_07-45-09.jpg)
+
+![View 5](https://github.com/JoseTor101/bring-u/blob/master/media/documentation/photo_2023-09-13_07-45-13.jpg)
+
+![View 6](https://github.com/JoseTor101/bring-u/blob/master/media/documentation/photo_2023-09-13_07-45-18.jpg)
+
+![View 7](https://github.com/JoseTor101/bring-u/blob/master/media/documentation/photo_2023-09-13_07-45-33.jpg)
+
+![View 8](https://github.com/JoseTor101/bring-u/blob/master/media/documentation/photo_2023-09-13_07-45-39.jpg)
 
 # 3. Video
