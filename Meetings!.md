@@ -163,7 +163,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - I implemented the database models in Django
 - I implemented Login and Sign-Up functionalities
 > Manuela Caro
-- 
+- Use a platform to make mockups.
 > Cristián Cardenas
 - I've got decent results from the AI using basic text
 
@@ -172,7 +172,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 - There's a base structure for sign-up forms in Django, so I couldnt implement all required fields listed in the database model. This form is under review (Even though is properly working)
 > Manuela Caro
-- 
+- It didn't required enough time.
 > Cristián Cardenas
 - Using paint and making only one line can make the AI print a completly different result
 
@@ -182,7 +182,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - Fix Sign-Up issues
 - Look forward implementing "place orders"
 > Manuela Caro
-- 
+- Finish the planned mockups and design the remaining ones.
 > Cristián Cardenas
 - Research better settings for the AI model
 
@@ -193,7 +193,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - I did implement placing orders functionality for restaurant in campus
 - I did create a profile view
 > Manuela Caro
-- 
+- I finished the planned mockups and I'm finishing the ones that were missing.
 > Cristián Cardenas
 - Implemented new settings to the AI making it better at reading signs and menus
 
@@ -201,7 +201,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Jose Tordecilla
 - Problems saving the information through the Django default form.
 > Manuela Caro
-- 
+- None
 > Cristián Cardenas
 - Some photos and it's quality changed the result completely
 
@@ -210,7 +210,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - Work on personalized request
 - Show orders in profile
 > Manuela Caro
-- 
+- finalize mockups and navigation diagram.
 > Cristián Cardenas
 - Researched for more training data (Also look up for data in spanish)
 # Weekly 2.4
@@ -221,7 +221,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - I did finish the place order requirement.
 - I extended profile functionalities: Now you can see active orders and cancel them. 
 > Manuela Caro
-- 
+- I finished mockups and navigation diagram
 > Cristián Cardenas
 - I've got pretty good results with the AI model and I could see the output in an image file and not via console
 
@@ -231,7 +231,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - Trouble parsing info and creating request in database. 
 
 > Manuela Caro
-- 
+- None
 > Cristián Cardenas
 - Triying to create an image containing the results of the image to text
 
@@ -239,7 +239,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Jose Tordecilla
 - Start my next sprint requirement, related to deliveries.
 > Manuela Caro
-- 
+- Implement what was designed in the mockups to the page.
 > Cristián Cardenas
-- Use more of the tools Tesseract provides to improve the AI model
+- Use more of the tools Tesseract provides to improve the AI model.
 
