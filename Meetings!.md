@@ -20,7 +20,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Jose Tordecilla
 - Brainstorming and I looked up for past or similar projects.
 > Manuela Caro
-- 
+- Brainstorming about problematics to solve.
 > Cristián Cardenas
 - Brainstorming in an attemp to create something original
 
@@ -28,7 +28,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Jose Tordecilla
 - Many ideas didn't convince me, so I had a problem mading up my mind
 > Manuela Caro
-- 
+- It was difficult to be in the same page.
 > Cristián Cardenas
 - A lot of things were already made
 
@@ -36,7 +36,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Jose Tordecilla
 - Think of what do I want the app to do, such as requirements, etc.
 > Manuela Caro
-- 
+- Think about the page looks.
 > Cristián Cardenas
 - THink out of the box
 
@@ -48,7 +48,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - I did show my worries about the project and possible solutions. 
 - I saw a tutorial about how to integrate ChatGPT API.
 > Manuela Caro
-- 
+- Learning about Django
 > Cristián Cardenas
 - Learned about multiple AI Tools for python
 
@@ -56,7 +56,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Jose Tordecilla
 - I couldn't properly set a scope for the project's requirements
 > Manuela Caro
-- 
+- It didn't required enough time.
 > Cristián Cardenas
 - A lot of AI Tools required training and that's not viable for this project scale
 
@@ -64,7 +64,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Jose Tordecilla
 - Propose 4 requirements for the project
 > Manuela Caro
-- 
+- Propose 4 requirements for the project
 > Cristián Cardenas
 - Use already trained tools for the project
 
