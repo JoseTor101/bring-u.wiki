@@ -14,6 +14,12 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - [Weekly 2.3](#weekly-23)
 - [Weekly 2.4](#weekly-24)
 
+**SPRINT III**
+- [Weekly 3.1](#weekly-31)
+- [Weekly 3.2](#weekly-32)
+- [Weekly 3.3](#weekly-33)
+- [Weekly 3.4](#weekly-34)
+
 # Weekly 1.1
  (July 24th to July 28th)
 ## What did I do ?
@@ -242,4 +248,87 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - Implement what was designed in the mockups to the page.
 > Cristián Cardenas
 - Use more of the tools Tesseract provides to improve the AI model.
+
+
+
+# Weekly 3.1
+ (September 18th to September 22th)
+
+## What did I do ?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+#### What problems did I have?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+#### What am I gonna do ?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+
+# Weekly 3.2
+ (September 25th to September 29th)
+
+## What did I do ?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+#### What problems did I have?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+#### What am I gonna do ?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+
+# Weekly 3.3
+ (October 2nd to October 6th)
+
+## What did I do ?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+#### What problems did I have?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+#### What am I gonna do ?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+
+
+# Weekly 3.4
+ (October 9th to October 13th)
+
+## What did I do ?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+#### What problems did I have?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+#### What am I gonna do ?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+
+
+
+
 
