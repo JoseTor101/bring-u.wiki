@@ -256,17 +256,23 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 ## What did I do ?
 > Jose Tordecilla
+- I created the show deliveries funtionality, integrating a new page and a toggle button in profile to deliver orders.
 > Manuela Caro
+
 > Cristián Cardenas
 
 #### What problems did I have?
 > Jose Tordecilla
+- I had to modify some models and views to integrate the deliveries, then a lot of things messed up but I fix them.
 > Manuela Caro
+
 > Cristián Cardenas
 
 #### What am I gonna do ?
 > Jose Tordecilla
+- Work in take deliveries requirement
 > Manuela Caro
+
 > Cristián Cardenas
 
 
@@ -275,17 +281,23 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 ## What did I do ?
 > Jose Tordecilla
+
 > Manuela Caro
+
 > Cristián Cardenas
 
 #### What problems did I have?
 > Jose Tordecilla
+
 > Manuela Caro
+
 > Cristián Cardenas
 
 #### What am I gonna do ?
 > Jose Tordecilla
+
 > Manuela Caro
+
 > Cristián Cardenas
 
 
@@ -294,17 +306,23 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 ## What did I do ?
 > Jose Tordecilla
+
 > Manuela Caro
+
 > Cristián Cardenas
 
 #### What problems did I have?
 > Jose Tordecilla
+
 > Manuela Caro
+
 > Cristián Cardenas
 
 #### What am I gonna do ?
 > Jose Tordecilla
+
 > Manuela Caro
+
 > Cristián Cardenas
 
 
@@ -314,17 +332,23 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 ## What did I do ?
 > Jose Tordecilla
+
 > Manuela Caro
+
 > Cristián Cardenas
 
 #### What problems did I have?
 > Jose Tordecilla
+
 > Manuela Caro
+
 > Cristián Cardenas
 
 #### What am I gonna do ?
 > Jose Tordecilla
+
 > Manuela Caro
+
 > Cristián Cardenas
 
 
