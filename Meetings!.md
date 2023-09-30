@@ -281,20 +281,22 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 ## What did I do ?
 > Jose Tordecilla
-
+- I finish show/take/cancel deliveries backend requirement
 > Manuela Caro
 
 > Cristián Cardenas
 
 #### What problems did I have?
 > Jose Tordecilla
-
+- Communication between vies when i tried to send info
 > Manuela Caro
 
 > Cristián Cardenas
 
 #### What am I gonna do ?
 > Jose Tordecilla
+
+- Start chat system so i can fully finish deliveries
 
 > Manuela Caro
 
