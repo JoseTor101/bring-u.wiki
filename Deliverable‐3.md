@@ -23,9 +23,14 @@
 
 # 2. Corporate image
 ![Brand](https://github.com/JoseTor101/bring-u/blob/master/media/documentation/brand.png)
+### Home
+<img src="https://github.com/JoseTor101/bring-u/blob/master/media/documentation/corporate1.jpg" height="400px" alt="brand-1">
 
-## Views
-![View 1](https://github.com/JoseTor101/bring-u/blob/master/media/documentation/photo_2023-09-13_07-45-27.jpg)
+### Restaurants request
+<img src="https://github.com/JoseTor101/bring-u/blob/master/media/documentation/corporate2.jpg" height="400px" alt="brand-2">
+
+### Personalized request
+<img src="https://github.com/JoseTor101/bring-u/blob/master/media/documentation/corporate3.jpg" height="400px" alt="brand-3">
 
 # 3. Video
 
