@@ -281,14 +281,14 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 ## What did I do ?
 > Jose Tordecilla
-- I finish show/take/cancel deliveries backend requirement
+- I finished show/take/cancel deliveries backend requirement
 > Manuela Caro
 
 > Cristián Cardenas
 
 #### What problems did I have?
 > Jose Tordecilla
-- Communication between vies when i tried to send info
+- Communication between views when i tried to send info
 > Manuela Caro
 
 > Cristián Cardenas
@@ -308,6 +308,8 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 ## What did I do ?
 > Jose Tordecilla
+- I installed a couple apps (Channels, Daphne) to create the chat system
+- I made most of the logic for the chat system
 
 > Manuela Caro
 
@@ -315,6 +317,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 #### What problems did I have?
 > Jose Tordecilla
+- I didn't fully comprenhend WebSockets theory with Django
 
 > Manuela Caro
 
@@ -322,6 +325,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 #### What am I gonna do ?
 > Jose Tordecilla
+- Look up examples and references for the chat system using django
 
 > Manuela Caro
 
@@ -334,21 +338,21 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 
 ## What did I do ?
 > Jose Tordecilla
-
+- I looked up for references and related chat system projects in django to fix issues with our system
 > Manuela Caro
 
 > Cristián Cardenas
 
 #### What problems did I have?
 > Jose Tordecilla
-
+- Everything seems to be right, but the websockets keeps on waiting to stablish the connection and won't send messages.
 > Manuela Caro
 
 > Cristián Cardenas
 
 #### What am I gonna do ?
 > Jose Tordecilla
-
+- I'll debug the websockets. Otherways  I'll try a different approach to the chat system, so the messages are seen in realtime
 > Manuela Caro
 
 > Cristián Cardenas
