@@ -258,21 +258,21 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Jose Tordecilla
 - I created the show deliveries funtionality, integrating a new page and a toggle button in profile to deliver orders.
 > Manuela Caro
-
+- Implement what was designed in the mockups to the page.
 > Cristián Cardenas
 
 #### What problems did I have?
 > Jose Tordecilla
 - I had to modify some models and views to integrate the deliveries, then a lot of things messed up but I fix them.
 > Manuela Caro
-
+- When doing pull, it appeared to me an error in the migrations that i didn't know how to solve.
 > Cristián Cardenas
 
 #### What am I gonna do ?
 > Jose Tordecilla
 - Work in take deliveries requirement
 > Manuela Caro
-
+-continue with the HTML.
 > Cristián Cardenas
 
 
@@ -283,14 +283,14 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Jose Tordecilla
 - I finished show/take/cancel deliveries backend requirement
 > Manuela Caro
-
+- Investigation about how to solve the error of the migrations and HTML code.
 > Cristián Cardenas
 
 #### What problems did I have?
 > Jose Tordecilla
 - Communication between views when i tried to send info
 > Manuela Caro
-
+- Couldn't solve yet the problem of the migrations.
 > Cristián Cardenas
 
 #### What am I gonna do ?
@@ -299,6 +299,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - Start chat system so i can fully finish deliveries
 
 > Manuela Caro
+- Continue with the HTML.
 
 > Cristián Cardenas
 
@@ -312,6 +313,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - I made most of the logic for the chat system
 
 > Manuela Caro
+- I applied what i learned about HTML in the page.
 
 > Cristián Cardenas
 
@@ -320,6 +322,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - I didn't fully comprenhend WebSockets theory with Django
 
 > Manuela Caro
+- None.
 
 > Cristián Cardenas
 
@@ -328,7 +331,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - Look up examples and references for the chat system using django
 
 > Manuela Caro
-
+- continue with the HTML.
 > Cristián Cardenas
 
 
@@ -340,21 +343,22 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Jose Tordecilla
 - I looked up for references and related chat system projects in django to fix issues with our system
 > Manuela Caro
-
+- I applied the typography and color palette to the page.
+- I solved the problem with the migrations.
 > Cristián Cardenas
 
 #### What problems did I have?
 > Jose Tordecilla
 - Everything seems to be right, but the websockets keeps on waiting to stablish the connection and won't send messages.
 > Manuela Caro
-
+- I had delays because i didn't undertand some bugs in the code.
 > Cristián Cardenas
 
 #### What am I gonna do ?
 > Jose Tordecilla
 - I'll debug the websockets. Otherways  I'll try a different approach to the chat system, so the messages are seen in realtime
 > Manuela Caro
-
+- I will finish 2 tabs.
 > Cristián Cardenas
 
 
