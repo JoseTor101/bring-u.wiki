@@ -19,6 +19,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - [Weekly 3.2](#weekly-32)
 - [Weekly 3.3](#weekly-33)
 - [Weekly 3.4](#weekly-34)
+- [OVERVIEW](#overview)
 
 # Weekly 1.1
  (July 24th to July 28th)
@@ -371,8 +372,11 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Cristián Cardenas
 - Make more specific instructions to ChatGpt so he can't make mistakes
 
+# OVERVIEW
+During the last sprint, the team made significant progress in various aspects of the project:
 
+First, we focused on implementing new functionalities to enhance the user experience. We successfully introduced features such as show deliveries, show/take/cancel deliveries, and a chat system to the platform. These additions not only make the platform more user-friendly but also provide additional value to our users. The team also worked on improving the visual design by applying the color palette and typography to the pages. Additionally, we resolved issues related to migrations and improved the integration of AI for image scanning. 
 
+While some challenges were encountered, such as difficulties with WebSockets and occasional issues with AI scan results, the team is committed to overcoming these obstacles. In the upcoming sprint, we plan to continue improving the chat system, working on HTML development, refining AI instructions to ensure the best possible results, develop a history functionality and fix issues we encounter.
 
-
-
+**As a team:** It's with a sense of disappointment that we acknowledge the challenges we've faced in our team's work coordination and project progression. Progress was uneven, and it became apparent that some team members left a significant portion of their tasks until the project's closing stages. This lack of collaboration and proactive effort placed additional strain on the team leader, who, at times, had to shoulder the bulk of the responsibilities. It serves as a reminder that, moving forward, we must collectively address these issues head-on, emphasizing teamwork and shared responsibility to ensure more successful and productive outcomes.
