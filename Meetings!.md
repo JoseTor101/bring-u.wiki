@@ -260,6 +260,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - Implement what was designed in the mockups to the page.
 > Cristián Cardenas
+- Changed tesseract package so it can be used with an exe
 
 #### What problems did I have?
 > Jose Tordecilla
@@ -267,6 +268,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - When doing pull, it appeared to me an error in the migrations that i didn't know how to solve.
 > Cristián Cardenas
+- Can be harder to work with because of the new file
 
 #### What am I gonna do ?
 > Jose Tordecilla
@@ -274,7 +276,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 -continue with the HTML.
 > Cristián Cardenas
-
+- I'll try to learn more ways to improve my working with the executable
 
 # Weekly 3.2
  (September 25th to September 29th)
@@ -285,6 +287,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - Investigation about how to solve the error of the migrations and HTML code.
 > Cristián Cardenas
+- I started to use a tool for cropping the selected images for the new Add menu functionality
 
 #### What problems did I have?
 > Jose Tordecilla
@@ -292,6 +295,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - Couldn't solve yet the problem of the migrations.
 > Cristián Cardenas
+- No problems at all, It just cost more time than expected.
 
 #### What am I gonna do ?
 > Jose Tordecilla
@@ -302,6 +306,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - Continue with the HTML.
 
 > Cristián Cardenas
+- Upgrade the HTML webpage.
 
 
 # Weekly 3.3
@@ -316,6 +321,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - I applied what i learned about HTML in the page.
 
 > Cristián Cardenas
+- Improved the AI functions so it can work with the new cropped image.
 
 #### What problems did I have?
 > Jose Tordecilla
@@ -325,6 +331,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - None.
 
 > Cristián Cardenas
+- It can be hard to convert the image from base64 so it can be opened with the AI function.
 
 #### What am I gonna do ?
 > Jose Tordecilla
@@ -333,7 +340,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - continue with the HTML.
 > Cristián Cardenas
-
+- Look for a way to convert the image from the upload to something the function can work with.
 
 
 # Weekly 3.4
@@ -346,6 +353,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - I applied the typography and color palette to the page.
 - I solved the problem with the migrations.
 > Cristián Cardenas
+- Integrated OpenAI so it can order for me the AI scan results that sometimes are a mess with some photos.
 
 #### What problems did I have?
 > Jose Tordecilla
@@ -353,6 +361,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - I had delays because i didn't undertand some bugs in the code.
 > Cristián Cardenas
+- ChatGpt doesn't always gave me the best results
 
 #### What am I gonna do ?
 > Jose Tordecilla
@@ -360,6 +369,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Manuela Caro
 - I will finish 2 tabs.
 > Cristián Cardenas
+- Make more specific instructions to ChatGpt so he can't make mistakes
 
 
 
