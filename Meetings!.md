@@ -21,6 +21,12 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - [Weekly 3.4](#weekly-34)
 - [OVERVIEW](#overview)
 
+**SPRINT IV**
+- [Weekly 4.1](#weekly-31)
+- [Weekly 4.2](#weekly-32)
+- [Weekly 4.3](#weekly-33)
+- [Weekly 4.4](#weekly-34)
+
 # Weekly 1.1
  (July 24th to July 28th)
 ## What did I do ?
@@ -380,3 +386,79 @@ First, we focused on implementing new functionalities to enhance the user experi
 While some challenges were encountered, such as difficulties with WebSockets and occasional issues with AI scan results, the team is committed to overcoming these obstacles. In the upcoming sprint, we plan to continue improving the chat system, working on HTML development, refining AI instructions to ensure the best possible results, develop a history functionality and fix issues we encounter.
 
 **As a team**, we need to acknowledge the challenges we've encountered in coordinating our work and ensuring effective communication during meetings. Our progress has been uneven, which has made it difficult to ensure a smooth and consistent workflow. Moving forward, it's essential that we address these issues collectively and prioritize teamwork and shared responsibility to enhance our overall productivity and project success.
+
+
+
+
+# Weekly 4.1
+ (October 16th to September 20th)
+
+## What did I do ?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+#### What problems did I have?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+#### What am I gonna do ?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+# Weekly 4.2
+ (October 23th to September 27th)
+
+## What did I do ?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+#### What problems did I have?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+#### What am I gonna do ?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+# Weekly 4.3
+ (October 30th to November 3rd)
+
+## What did I do ?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+#### What problems did I have?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+#### What am I gonna do ?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+
+# Weekly 4.3
+ (November 6th to November 10th)
+
+## What did I do ?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+#### What problems did I have?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
+
+#### What am I gonna do ?
+> Jose Tordecilla
+> Manuela Caro
+> Cristián Cardenas
