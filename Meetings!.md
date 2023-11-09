@@ -22,10 +22,10 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - [OVERVIEW](#overview)
 
 **SPRINT IV**
-- [Weekly 4.1](#weekly-31)
-- [Weekly 4.2](#weekly-32)
-- [Weekly 4.3](#weekly-33)
-- [Weekly 4.4](#weekly-34)
+- [Weekly 4.1](#weekly-41)
+- [Weekly 4.2](#weekly-42)
+- [Weekly 4.3](#weekly-43)
+- [Weekly 4.4](#weekly-44)
 
 # Weekly 1.1
  (July 24th to July 28th)
@@ -395,70 +395,104 @@ While some challenges were encountered, such as difficulties with WebSockets and
 
 ## What did I do ?
 > Jose Tordecilla
+- I solved the issue with the realtime connection in the chat system
 > Manuela Caro
+-
 > Cristián Cardenas
+-
 
 #### What problems did I have?
 > Jose Tordecilla
+- I had to redo the whole chat system to make it work.
 > Manuela Caro
+-
 > Cristián Cardenas
-
+-
 #### What am I gonna do ?
 > Jose Tordecilla
+- Fix security vulnerabilities in the chat system
 > Manuela Caro
+-
 > Cristián Cardenas
+-
 
 # Weekly 4.2
  (October 23th to September 27th)
 
 ## What did I do ?
 > Jose Tordecilla
+- I fixed the vulnerabilities: An user can just access chats related to it. 
 > Manuela Caro
+-
 > Cristián Cardenas
+-
 
 #### What problems did I have?
 > Jose Tordecilla
+- I had to look up for decorators in django
 > Manuela Caro
+-
 > Cristián Cardenas
+-
 
 #### What am I gonna do ?
 > Jose Tordecilla
+- Complete logic to finish a delivery
 > Manuela Caro
+-
 > Cristián Cardenas
+-
 
 # Weekly 4.3
  (October 30th to November 3rd)
 
 ## What did I do ?
 > Jose Tordecilla
+- I finished the logic to finish a delivery from both ways (user/delivery man)
 > Manuela Caro
+-
 > Cristián Cardenas
+-
 
 #### What problems did I have?
 > Jose Tordecilla
+- Logic from previous deliveries had to be adapted to implement a finish delivery functionality
 > Manuela Caro
+-
 > Cristián Cardenas
+-
 
 #### What am I gonna do ?
 > Jose Tordecilla
+- Find a way of implementing notifications
 > Manuela Caro
+-
 > Cristián Cardenas
+-
 
-
-# Weekly 4.3
+# Weekly 4.4
  (November 6th to November 10th)
 
 ## What did I do ?
 > Jose Tordecilla
+- I created a new model and view to handle notifications. It's very rudimentary but it works
 > Manuela Caro
+-
 > Cristián Cardenas
+-
 
 #### What problems did I have?
 > Jose Tordecilla
+- I have to adapt all the project to handle notifications, so it's a big consuming task. Besides, asgi communication logic must be done in order to make it work and I dont have a good experience implementing that with the chat system. 
+
 > Manuela Caro
+-
 > Cristián Cardenas
+-
 
 #### What am I gonna do ?
 > Jose Tordecilla
+- Refine the overview of notifications and the page in general ^-^
 > Manuela Caro
+-
 > Cristián Cardenas
