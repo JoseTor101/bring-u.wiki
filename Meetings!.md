@@ -398,7 +398,7 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Jose Tordecilla
 - I solved the issue with the realtime connection in the chat system
 > Manuela Caro
--
+- 
 > Cristián Cardenas
 -
 
