@@ -499,3 +499,24 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Cristián Cardenas
 
 # RETROSPECTIVE - II
+
+For this sprint we managed to make significant progress in the development of the project objectives that we set out at the beginning, although there were some things to develop, they do not affect the main functionality of the page. We are proud to show this first version of what we initially imagined with Bring-u as a product. 
+
+Best practices: 
+
+- Weekly meetings were indispensable tools for organizing the team, putting ideas on the table and discussing individual progress.
+- The fact that everyone focused their skills on requirements according to these streamlined the development process.
+- Managing the project with a version control system such as GIT facilitated the individual progress to reach a joint product.
+
+
+Process improvements:
+
+- Setting clear objectives from the beginning is the key to establishing the scope of the project. Although at the beginning of the semester space was taken out to draw up the project architecture, it often did not consider important features. More time should be taken to draw up a good project architecture. 
+- Meetings should have been held more frequently.
+
+Process problems and bottlenecks: 
+
+- The members should have been more proactive in the development of the project, the team leader cannot always be telling everyone what to do.
+- The workload within the team was uneven, many times when tasks were assigned, these weren't complete or even start.
+- Handling a new tool like Django took development time away from solving problems that we had no idea how to solve.
+- Coding should be subject to a standard among team members. It is true that the code can become a bit overwhelming for a person unfamiliar with the project and encountering different ways to implement solutions among the team does not make this process any easier.
