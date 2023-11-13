@@ -19,13 +19,14 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 - [Weekly 3.2](#weekly-32)
 - [Weekly 3.3](#weekly-33)
 - [Weekly 3.4](#weekly-34)
-- [OVERVIEW](#overview)
+- [RETROSPECTIVE](#retrospective)
 
 **SPRINT IV**
 - [Weekly 4.1](#weekly-41)
 - [Weekly 4.2](#weekly-42)
 - [Weekly 4.3](#weekly-43)
 - [Weekly 4.4](#weekly-44)
+- [RETROSPECTIVE - II](#retrospective---ii)
 
 # Weekly 1.1
  (July 24th to July 28th)
@@ -378,7 +379,7 @@ Record of team meeetings, based on: what we did, which problems we had, and what
 > Cristián Cardenas
 - Make more specific instructions to ChatGpt so he can't make mistakes
 
-# OVERVIEW
+# RETROSPECTIVE
 During the last sprint, the team made significant progress in various aspects of the project:
 
 First, we focused on implementing new functionalities to enhance the user experience. We successfully introduced features such as show deliveries, show/take/cancel deliveries, and a chat system to the platform. These additions not only make the platform more user-friendly but also provide additional value to our users. The team also worked on improving the visual design by applying the color palette and typography to the pages. Additionally, we resolved issues related to migrations and improved the integration of AI for image scanning. 
@@ -496,3 +497,5 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Manuela Caro
 -
 > Cristián Cardenas
+
+# RETROSPECTIVE - II
