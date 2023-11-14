@@ -398,7 +398,7 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Jose Tordecilla
 - I solved the issue with the realtime connection in the chat system
 > Manuela Caro
-- 
+- I updated the project with my classmates progress and downloading the libraries that were needed for the correct operation of it
 > Cristián Cardenas
 -
 
@@ -406,14 +406,14 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Jose Tordecilla
 - I had to redo the whole chat system to make it work.
 > Manuela Caro
--
+- It took me a while because some documents were not downloaded properly
 > Cristián Cardenas
 -
 #### What am I gonna do ?
 > Jose Tordecilla
 - Fix security vulnerabilities in the chat system
 > Manuela Caro
--
+- Continue with HTML
 > Cristián Cardenas
 -
 
@@ -424,7 +424,7 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Jose Tordecilla
 - I fixed the vulnerabilities: An user can just access chats related to it. 
 > Manuela Caro
--
+- I finished the landing page and the business page
 > Cristián Cardenas
 -
 
@@ -432,7 +432,7 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Jose Tordecilla
 - I had to look up for decorators in django
 > Manuela Caro
--
+- None
 > Cristián Cardenas
 -
 
@@ -440,7 +440,7 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Jose Tordecilla
 - Complete logic to finish a delivery
 > Manuela Caro
--
+- Continue with the business menu and the "about us" field
 > Cristián Cardenas
 -
 
