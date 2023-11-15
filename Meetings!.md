@@ -451,7 +451,7 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Jose Tordecilla
 - I finished the logic to finish a delivery from both ways (user/delivery man)
 > Manuela Caro
--
+- I finished the following fields: About Us, Log In, Sign In and the Business Menu
 > Cristián Cardenas
 -
 
@@ -459,7 +459,7 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Jose Tordecilla
 - Logic from previous deliveries had to be adapted to implement a finish delivery functionality
 > Manuela Caro
--
+- Some elements were not working and I looked for help
 > Cristián Cardenas
 -
 
@@ -467,7 +467,7 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Jose Tordecilla
 - Find a way of implementing notifications
 > Manuela Caro
--
+- Finish the profile and the last details of the page
 > Cristián Cardenas
 -
 
@@ -478,7 +478,7 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Jose Tordecilla
 - I created a new model and view to handle notifications. It's very rudimentary but it works
 > Manuela Caro
--
+- I finished the profile
 > Cristián Cardenas
 -
 
@@ -487,7 +487,7 @@ While some challenges were encountered, such as difficulties with WebSockets and
 - I have to adapt all the project to handle notifications, so it's a big consuming task. Besides, asgi communication logic must be done in order to make it work and I dont have a good experience implementing that with the chat system. 
 
 > Manuela Caro
--
+- None
 > Cristián Cardenas
 -
 
@@ -495,7 +495,7 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Jose Tordecilla
 - Refine the overview of notifications and the page in general ^-^
 > Manuela Caro
--
+- Finish last details of the deliverable
 > Cristián Cardenas
 
 # RETROSPECTIVE - II
