@@ -56,13 +56,19 @@
 ## 3.4 Deployment view
 ![Deployment view](https://github.com/JoseTor101/bring-u/blob/master/media/documentation/dev-4/deployment-diagram.png)
 # 4. Usability analysis
-| Comment / Observation | Possible Improvement Action | Improvement Implementation (Yes / No) |
-|------------------------|------------------------------|-----------------------------------------|
-|                        |                              |                                         |
-|                        |                              |                                         |
-|                        |                              |                                         |
-|                        |                              |                                         |
-|                        |                              |                                         |
+
+| Comment / Observation                                      | Possible Improvement Action                                                        | Improvement Implementation (Yes / No) |
+| ------------------------------------------------------------ | ---------------------------------------------------------------------------------- | -------------------------------------- |
+| Many things are in English                                  | Add an option to change the language of the application or switch everything to Spanish | No                                   |
+| Help button                                                 | Create a button that redirects to a new page, possibly with a chatbot to assist the user if they are lost | Yes                                  |
+| More clarity in the request section, the titles are confusing | Change the names and provide a more detailed description of what each option is for | No                                   |
+| Promotions do not redirect to businesses                     | Add a property to the images so that they are related to the respective business and redirect us to it | Yes                                  |
+| Nothing in the "About Us" section, should show the history of the application, members, and contact | Create a view for the "About Us" section where all relevant information about the team, history, and contact is mentioned | Yes                                  |
+| Chat list should display the name of the person I'm talking to | Change the HTML in the chat to use the username instead of the chat ID           | No                                   |
+| Likes the chat format, wants it to show the date and time    | None                                                                             | No                                   |
+| Error occurs when nobody has taken my order and I click "Finish" | Add verification so that the "Finish Order" button only appears when the order has been taken by a delivery person | Yes                                  |
+| Money handling should be within the application, don't know how much to pay the delivery person | Add virtual payment options and a flexible service reward system for delivery people based on certain criteria | Yes                                  |
+| The page is visually too rustic                              | Work on the frontend of the page                                                  | Yes                                  |
 
 
 # 5. Future work
