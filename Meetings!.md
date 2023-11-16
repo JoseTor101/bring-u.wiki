@@ -400,7 +400,7 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Manuela Caro
 - I updated the project with my classmates progress and downloading the libraries that were needed for the correct operation of it
 > Cristián Cardenas
--
+- I fixed the chat gpt output string
 
 #### What problems did I have?
 > Jose Tordecilla
@@ -408,14 +408,14 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Manuela Caro
 - It took me a while because some documents were not downloaded properly
 > Cristián Cardenas
--
+- Sometimes gpt gives you different answers in the same context
 #### What am I gonna do ?
 > Jose Tordecilla
 - Fix security vulnerabilities in the chat system
 > Manuela Caro
 - Continue with HTML
 > Cristián Cardenas
--
+- Make it simpler for chat gpt to process.
 
 # Weekly 4.2
  (October 23th to September 27th)
@@ -426,7 +426,7 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Manuela Caro
 - I finished the landing page and the business page
 > Cristián Cardenas
--
+- I've tried to convert the string output to a visalizable table in the html page.
 
 #### What problems did I have?
 > Jose Tordecilla
@@ -434,7 +434,7 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Manuela Caro
 - None
 > Cristián Cardenas
--
+- Passing the data from python to the html webpage in a simple string was literally impossible.
 
 #### What am I gonna do ?
 > Jose Tordecilla
@@ -442,7 +442,7 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Manuela Caro
 - Continue with the business menu and the "about us" field
 > Cristián Cardenas
--
+- Fix the python output and try to make it easier to use in the html code.
 
 # Weekly 4.3
  (October 30th to November 3rd)
@@ -453,7 +453,7 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Manuela Caro
 - I finished the following fields: About Us, Log In, Sign In and the Business Menu
 > Cristián Cardenas
--
+- Finally got some table output which I can see in the html page.
 
 #### What problems did I have?
 > Jose Tordecilla
@@ -461,7 +461,7 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Manuela Caro
 - Some elements were not working and I looked for help
 > Cristián Cardenas
--
+- I had to correct a lot of times the output result code.
 
 #### What am I gonna do ?
 > Jose Tordecilla
@@ -469,7 +469,7 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Manuela Caro
 - Finish the profile and the last details of the page
 > Cristián Cardenas
--
+- Add those results to the webpage models.
 
 # Weekly 4.4
  (November 6th to November 10th)
@@ -480,16 +480,15 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Manuela Caro
 - I finished the profile
 > Cristián Cardenas
--
+- Tried to add the restaurant scan results to the Django Models.
 
 #### What problems did I have?
 > Jose Tordecilla
 - I have to adapt all the project to handle notifications, so it's a big consuming task. Besides, asgi communication logic must be done in order to make it work and I dont have a good experience implementing that with the chat system. 
-
 > Manuela Caro
 - None
 > Cristián Cardenas
--
+- It's not a good idea to give to every user the ability to change the django models.
 
 #### What am I gonna do ?
 > Jose Tordecilla
@@ -497,6 +496,7 @@ While some challenges were encountered, such as difficulties with WebSockets and
 > Manuela Caro
 - Finish last details of the deliverable
 > Cristián Cardenas
+- Find a better way to update the restaurants models.
 
 # RETROSPECTIVE - II
 
