@@ -81,5 +81,5 @@ Having as a base the meal system, we can look for a way to implement the carpool
 The visual part of the page can also be upscale. Due to time issues, the development of Bring-u was focused more on the functional than the visual aspect, and for the business model we focused at, to have a visually pleasing product is indispensable.
 
 # 6. Videos
-[Link](https://clipchamp.com/watch/SmQDXR7n2hy)
-[Link](https://youtu.be/YhR3FUThF_A)
+|[Link](https://clipchamp.com/watch/SmQDXR7n2hy)
+|[Link](https://youtu.be/YhR3FUThF_A)
