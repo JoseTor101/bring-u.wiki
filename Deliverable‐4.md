@@ -82,4 +82,4 @@ The visual part of the page can also be upscale. Due to time issues, the develop
 
 # 6. Videos
 [Link](https://clipchamp.com/watch/SmQDXR7n2hy)
-[Link](https://clipchamp.com/watch/SmQDXR7n2hy)
+[Link](https://youtu.be/YhR3FUThF_A)
