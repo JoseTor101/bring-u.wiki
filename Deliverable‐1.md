@@ -1,4 +1,4 @@
-# Deliverable 1: Project definition and Software Requirements Specification
+# Project definition and Software Requirements Specification
 
 # Content
 
@@ -19,7 +19,7 @@
  - [3.4 Performance requirements](#34-performance-requirements)
  - [3.5 Logical database requirements](#35-logical-database-requirements)
  - [3.6 Design constraints](#36-design-constraints)
-- [4. Video](#4-video)
+
 
 # 1. Introduction
 ## 1.1 Purpose
@@ -209,6 +209,3 @@ The system must be buil based on the following entities:
 **DC02:** The app's design shall enable real-time updates for delivery and carpooling statuses, ensuring users receive timely information about their requests and rides.
 
 **DC03:** The app shall limit third-party integrations to essential services that enhance the user experience, prioritizing security and minimizing potential vulnerabilities.
-
-# 4. Video
-[LINK](https://drive.google.com/file/d/1SUQD0kN9nhSILnPV-zjh5y-zaP7Lllyg/view)
